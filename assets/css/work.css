@@ -1,0 +1,14 @@
+/* UI/UX 상세 페이지 */
+.work-head{padding:clamp(48px,7vw,88px) 0 clamp(28px,4vw,44px)}
+.work-cat{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:12px}
+.work-head h1{font-size:clamp(30px,5vw,52px);font-weight:700;line-height:1.15;color:#fff}
+.work-lead{margin-top:12px;color:#bbb;font-size:clamp(15px,1.6vw,18px)}
+
+.slides{display:grid;gap:clamp(12px,2vw,24px)}
+.slides img{width:100%;border-radius:4px;background:#111}
+
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:clamp(40px,6vw,72px);border-top:1px solid var(--line);padding-top:28px}
+.pager a{display:flex;flex-direction:column;gap:4px;font-size:clamp(17px,2vw,22px);font-weight:700;color:#fff}
+.pager small{font-size:11px;letter-spacing:.14em;color:var(--muted);font-weight:600}
+.pager-next{text-align:right;align-items:flex-end;margin-left:auto}
+.pager a:hover{color:var(--accent)}
