@@ -42,6 +42,7 @@
 .resume dl{display:grid;grid-template-columns:120px 150px 1fr;row-gap:18px;font-size:14px}
 .resume dt{color:var(--muted);font-size:11px;letter-spacing:.12em;padding-top:3px}
 .resume .date{color:#aaa}
+.resume dl{width:max-content;max-width:100%;justify-self:end;margin-right:var(--profile-right-space,0px)}
 .resume small{display:block;color:var(--muted);font-size:13px}
 
 /* ---------- 반응형 ---------- */
@@ -55,7 +56,7 @@
   .tabs{gap:20px}
   .tabs button{font-size:12px;letter-spacing:.08em;white-space:nowrap}
   .grid{grid-template-columns:1fr}
-  .resume dl{grid-template-columns:96px 1fr}
+  .resume dl{grid-template-columns:96px 1fr;width:100%;justify-self:stretch;margin-right:0}
   .resume dl .date{grid-column:2}
   .resume dl dd:not(.date){grid-column:2}
   .resume dl dt{grid-row:span 2}
