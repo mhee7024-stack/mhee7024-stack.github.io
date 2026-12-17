@@ -61,3 +61,5 @@
   .resume dl dd:not(.date){grid-column:2}
   .resume dl dt{grid-row:span 2}
 }
+
+.tabs{border:0;gap:8px;flex-wrap:wrap;padding-top:32px}.tabs button{border:1px solid #444;border-radius:999px;padding:8px 16px;letter-spacing:.06em}.tabs button[aria-pressed="true"]{background:#eee;border-color:#eee;color:#000}.tabs button:hover{border-color:#aaa}

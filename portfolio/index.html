@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박민희 포트폴리오</title>
+<meta name="description" content="편안함을 먼저 생각하는 디자이너 박민희의 UI/UX · 웹 퍼블리싱 포트폴리오">
+<link rel="preload" href="/assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/shared-nav.css">
+<link rel="stylesheet" href="/assets/css/home.css">
+<script src="/assets/js/nav.js" defer></script>
+<script src="/assets/js/filter.js" defer></script>
+
+</head>
+<body class="portfolio-page">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hd">
+  <div class="wrap">
+    <span class="hd-title" aria-hidden="true">PORTFOLIO</span>
+    <button type="button" class="menu-btn" aria-controls="main-nav" aria-expanded="false" aria-label="메뉴 열기"><span></span></button>
+    <nav class="nav" id="main-nav" aria-label="주 메뉴">
+      <ul>
+        <li class="nav-global nav-home"><a class="nav-link" href="/">HOME</a></li>
+        <li class="nav-category">
+          <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-uiux">UI/UX <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+          <ul class="dd" id="dd-uiux" hidden>
+            <li><a href="/work/nol-ticket/">NOL ticket</a></li>
+            <li><a href="/work/babitalk/">BABITALK</a></li>
+            <li><a href="/work/glowpick/">GLOWPICK</a></li>
+          </ul>
+        </li>
+        <li class="nav-category">
+          <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-web">WEB PUBLISHING <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
+          <ul class="dd" id="dd-web" hidden>
+            <li><a href="/foodmus/" target="_blank" rel="noopener"><span class="ext">푸드머스 PC</span><span class="sr-only">(새 탭)</span></a></li>
+            <li><a href="/foodmus/mobile/" target="_blank" rel="noopener"><span class="ext">푸드머스 모바일</span><span class="sr-only">(새 탭)</span></a></li>
+            <li><a href="/up-responsive/" target="_blank" rel="noopener"><span class="ext">UP 반응형 웹</span><span class="sr-only">(새 탭)</span></a></li>
+          </ul>
+        </li>
+        <li class="nav-global nav-profile"><a class="nav-link" href="/about/">PROFILE</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="wrap" data-filter-root>
+    <div class="tabs" role="group" aria-label="작업 분류">
+      <button type="button" data-f="all" aria-pressed="true">ALL</button>
+      <button type="button" data-f="uiux" aria-pressed="false">UI/UX</button>
+      <button type="button" data-f="web" aria-pressed="false">WEB PUBLISHING</button>
+    </div>
+
+    <section class="sec" data-cat="uiux" aria-labelledby="sec-uiux">
+      <h2 id="sec-uiux">UI/UX</h2>
+      <ul class="grid">
+        <li class="card">
+          <div class="thumb"><img src="/work/nol-ticket/img/p-04.jpg" alt="" width="1600" height="900"></div>
+          <h3><a class="card-link" href="/work/nol-ticket/">NOL ticket</a></h3>
+          <p>공연·스포츠 티켓 예매 앱 놀티켓 스포츠 리디자인</p>
+        </li>
+        <li class="card">
+          <div class="thumb"><img src="/work/babitalk/img/p-15.jpg" alt="" width="1600" height="900"></div>
+          <h3><a class="card-link" href="/work/babitalk/">BABITALK</a></h3>
+          <p>성형·피부 시술 정보 플랫폼 바비톡 앱 리디자인</p>
+        </li>
+        <li class="card">
+          <div class="thumb"><img src="/work/glowpick/img/p-23.jpg" alt="" width="1600" height="900"></div>
+          <h3><a class="card-link" href="/work/glowpick/">GLOWPICK</a></h3>
+          <p>뷰티 리뷰 기반 화장품 탐색 앱 글로우픽 리디자인</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sec" data-cat="web" aria-labelledby="sec-web">
+      <h2 id="sec-web">WEB PUBLISHING</h2>
+      <ul class="grid">
+        <li class="card">
+          <div class="thumb"><img src="/assets/img/thumb-foodmus.jpg" alt="" width="560" height="309"></div>
+          <h3><a class="card-link" href="/foodmus/" target="_blank" rel="noopener">푸드머스 웹사이트<span class="sr-only">(새 탭)</span></a></h3>
+          <p>PC · 모바일 · HTML/CSS/jQuery · 웹 접근성</p>
+          <div class="card-actions">
+            <a href="/foodmus/" target="_blank" rel="noopener">PC 버전 보기<span class="sr-only">(새 탭)</span></a>
+            <a href="/foodmus/mobile/" target="_blank" rel="noopener">모바일 버전 보기<span class="sr-only">(새 탭)</span></a>
+          </div>
+        </li>
+        <li class="card">
+          <div class="thumb"><img src="/assets/img/thumb-up.jpg" alt="" width="560" height="341"></div>
+          <h3><a class="card-link" href="/up-responsive/" target="_blank" rel="noopener">UP 반응형 웹<span class="sr-only">(새 탭)</span></a></h3>
+          <p>반응형 · Media Query</p>
+        </li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <p>박민희 Park Min Hee · <a href="mailto:mhee7024@gmail.com">mhee7024@gmail.com</a></p>
+    <p>© 2026 Park Min Hee</p>
+  </div>
+</footer>
+</body>
+</html>
